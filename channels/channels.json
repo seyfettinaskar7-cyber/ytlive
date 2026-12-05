@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T02:19:45.861494",
+  "generated": "2026-12-05T14:04:59.112931",
   "count": 1,
   "channels": [
     {
@@ -8,7 +8,7 @@
       "id": "UCHPDorZxpe9c6WDnXKHCjYA",
       "quality": "1080p",
       "status": "live",
-      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796458785/ei/wXQTa-u3G42RsfIPnrermQo/ip/2a09:bac5:cbba:154b::21f:80/id/l3wDTgt2dl8.1/itag/301/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D299/rqh/1/hls_chunk_host/rr2---sn-nx5e6nle.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZFAFb93-txvn_NRp-jgpq2t7D43fPxMH7qdzVSwMfK7HJsRRfuyyrSKQLWlDiAfiKlWthOGYRqbURvs/spc/nfZ8ZoB3yMtENI7iUI8CMtcGIMzkMON56KYRr-u24oblERFOd0rxR1KIe57v/vprv/1/reg/0/playlist_type/DVR/initcwndbps/4034500/met/1796437185,/mh/tE/mm/44/mn/sn-nx5e6nle/ms/lva/mv/m/mvi/2/pl/40/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52390982,52409619/mt/1796436761/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAOqFp_6WRlGe4VseCjhjTjryWM3SrmOLKNM9p7XgHBfCAiEA-wsZgkXDr0xMklMLb49PAbY5_Q7n2miI30U71nl5D2o%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgTSGm15EhQnsQxTaniLrLkIXSwF8uc3fn7PvQ9aOFf4gCIAIxLYks0iMl7sXdyLtKdU7NO51_k26l1so5hp2tmD_c/playlist/index.m3u8",
+      "url": "https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796501098/ei/ChoUa5GVC5uLkucP1tvvqA0/ip/2a09:bac5:9f25:32a0::50b:5f/id/l3wDTgt2dl8.1/itag/301/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D299/rqh/1/hls_chunk_host/rr4---sn-p5qddn7z.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZFAFb_DaO90TZxUtm544SBgJR6ccMjR7UuifB2-5J4kek5fq3_nDTV7bbLtuv5RYOFfjw7vhkBAvAIO/spc/nfZ8ZnFGvKtVETWtah8SkcNdeGE71IIsqZaZrWR4KB-AZD-0rTlVwDaqG_3H/vprv/1/reg/0/playlist_type/DVR/met/1796479499,/mh/tE/mm/44/mn/sn-p5qddn7z/ms/lva/mv/u/mvi/4/pl/39/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52390982/mt/1796479283/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAJfgpSZ9txzH9uv95-sM2V1bhD_5PmH55XrDHgN0a5FUAiBV6vBAHFD1R5wwxxbpa3gkVWmfcMgdmTlAHWDjJ3c9hw%3D%3D/lsparams/hls_chunk_host,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgcg2f6MLHBsKbLRgdXPVKMBE05ni66-W1NGpufVDIwK8CIEp4z0EnrkJoiwANkSKyqPoDVvBprUFHDlXVQ2R-I6Jn/playlist/index.m3u8",
       "country": "UK"
     }
   ]
