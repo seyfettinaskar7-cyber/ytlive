@@ -1,16 +1,13 @@
 #EXTM3U
 #EXT-X-VERSION:3
-# Generated: 2026-12-11 21:45:46 UTC
-# Total channels: 1
+# Generated: 2026-12-12 14:02:51 UTC
+# Total channels: 0
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
 
-#EXTINF:-1 tvg-id="UCHPDorZxpe9c6WDnXKHCjYA" tvg-logo="logos/UCHPDorZxpe9c6WDnXKHCjYA.jpg" tvg-name="Ankara Büyükşehir Belediyesi" group-title="General",Ankara Büyükşehir Belediyesi [HLS Variant]
-https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1797047146/ei/CW8ca7rJPMWlzLUPpbXD2QU/ip/2a09%3Abac1%3A7681%3A5e78%3A%3A50a%3A3/id/l3wDTgt2dl8.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/30/manifest_duration/30/maudio/1/bui/AZIlyCiGwJFIX7UzbnPVjEViwJCh7Lc45oPqG-oSLqBiPWVZb-wx5GftViw_4N6phPZ0OF1IbXBxi1e4/spc/nfZ8Zp3N7iITBz1hVhBH_h4zd09J6vWAXR7Os_cjAjHXSYLLVFuoKSp5Vcad/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/ncsapi/1/keepalive/yes/fexp/51565116%2C52409619/dover/11/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAJBfbpTRx5tl_2J1o9y4EZV-GU66q_Ow1Lwz4TTxmOm_AiEA-v59Nt18lQPele8VFcXebHuE6VcY2VsLokGfU7m9Fz0%3D/file/index.m3u8
 
-
-# Summary: 1/1 streams active
-# Quality: 1x1080p, 0x720p, 0x480p
-# Categories: General:1
-# Countries: UK:1
+# Summary: 0/0 streams active
+# Quality: 0x1080p, 0x720p, 0x480p
+# Categories: 
+# Countries: 
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
-# Updated: 2026-12-11 21:45:46 UTC
+# Updated: 2026-12-12 14:02:51 UTC
