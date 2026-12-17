@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261217113001 ">
+<tv generator-info-name="YouTube Live EPG Generator" date="20261217193455 ">
   <channel id="UCHPDorZxpe9c6WDnXKHCjYA">
     <display-name>Ankara Büyükşehir Belediyesi</display-name>
     <icon src="logos/UCHPDorZxpe9c6WDnXKHCjYA.jpg"/>
   </channel>
-  <programme start="20261217113001 +0000" stop="20261217123001 +0000" channel="UCHPDorZxpe9c6WDnXKHCjYA">
-    <title>EMLAK İSTİMLAK DAİ BŞK - Mülkiyeti Tasarrufu Belediyemize Ait 5 Adet Taşınmazın Kiraya Verilmesi İşi 2026-12-17 11:30</title>
+  <programme start="20261217193455 +0000" stop="20261217203455 +0000" channel="UCHPDorZxpe9c6WDnXKHCjYA">
+    <title>ABB WEB TV 2026-12-17 19:34</title>
     <desc>Live YouTube stream from Ankara Büyükşehir Belediyesi</desc>
     <category>Live</category>
   </programme>
