@@ -1,16 +1,13 @@
 #EXTM3U
 #EXT-X-VERSION:3
-# Generated: 2026-12-17 23:24:47 UTC
-# Total channels: 1
+# Generated: 2026-12-18 04:26:37 UTC
+# Total channels: 0
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
 
-#EXTINF:-1 tvg-id="UCHPDorZxpe9c6WDnXKHCjYA" tvg-logo="logos/UCHPDorZxpe9c6WDnXKHCjYA.jpg" tvg-name="Ankara Büyükşehir Belediyesi" group-title="General",Ankara Büyükşehir Belediyesi [Mobile]
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797571486/ei/Pm8ka9bfOMSLsfIP1sSB6A4/ip/2a09:bac5:6214:28::4:301/id/l3wDTgt2dl8.1/itag/94/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D135/rqh/1/hls_chunk_host/rr2---sn-2on4v5-5j.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCi8inlILOljWyu-7079HMAY136gr_S8JuDzEPX9eXMU1z1xBTn7804UQ3RLbcCOFeM7AGrAePcH/spc/nfZ8ZkQxMLb6b7rDxkVLdz4rZqitlDStP61Hd9egiinQUmRfhLQp0FZfAfQ7/vprv/1/reg/0/playlist_type/DVR/initcwndbps/3976875/met/1797549887,/mh/tE/mm/44/mn/sn-2on4v5-5j/ms/lva/mv/m/mvi/2/pl/44/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521/mt/1797549417/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAL4LMlS7B9sY3ep2qFIQTfaJWexxWkoBccNHXMlroaGOAiEA9iGtGvjdIRuYZCyxMFuN0OzF1wwkAVzWxXA5MzPIAWU%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhALqYFfs3AZhzh7H7J7A-33M7PbhkC7dnG1xErl7tnUgEAiEAxRWK834OfRKys11XSW9UNpxmMj-7Ozeo6bXXeC9j9BM%3D/playlist/index.m3u8
 
-
-# Summary: 1/1 streams active
-# Quality: 1x1080p, 0x720p, 0x480p
-# Categories: General:1
-# Countries: UK:1
+# Summary: 0/0 streams active
+# Quality: 0x1080p, 0x720p, 0x480p
+# Categories: 
+# Countries: 
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
-# Updated: 2026-12-17 23:24:47 UTC
+# Updated: 2026-12-18 04:26:37 UTC
