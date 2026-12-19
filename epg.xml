@@ -1,12 +1,2 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv generator-info-name="YouTube Live EPG Generator" date="20261219103047 ">
-  <channel id="UCHPDorZxpe9c6WDnXKHCjYA">
-    <display-name>Ankara Büyükşehir Belediyesi</display-name>
-    <icon src="logos/UCHPDorZxpe9c6WDnXKHCjYA.jpg"/>
-  </channel>
-  <programme start="20261219103047 +0000" stop="20261219113047 +0000" channel="UCHPDorZxpe9c6WDnXKHCjYA">
-    <title>ABB WEB TV 2026-12-19 10:30</title>
-    <desc>Live YouTube stream from Ankara Büyükşehir Belediyesi</desc>
-    <category>Live</category>
-  </programme>
-</tv>
+<tv generator-info-name="YouTube Live EPG Generator" date="20261219190350 "/>
