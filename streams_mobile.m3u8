@@ -1,11 +1,11 @@
 #EXTM3U
 #EXT-X-VERSION:3
-# Generated: 2026-12-24 05:17:33 UTC
+# Generated: 2026-12-24 17:05:41 UTC
 # Total channels: 1
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
 
 #EXTINF:-1 tvg-id="UCHPDorZxpe9c6WDnXKHCjYA" tvg-logo="logos/UCHPDorZxpe9c6WDnXKHCjYA.jpg" tvg-name="Ankara Büyükşehir Belediyesi" group-title="General",Ankara Büyükşehir Belediyesi [Mobile]
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798111052/ei/7Kosa7W8K7K9t7EPopH6gAg/ip/2a09:bac5:cbb8:154b::21f:12f/id/l3wDTgt2dl8.1/itag/94/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D135/rqh/1/hls_chunk_host/rr2---sn-nx5e6nle.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCgjS-507v3qxKmfmvVzWQo96Fz4wYthtaawzeRmLjoiW_layBXKkd8VkGnxrvHLySljiKHmZamF/spc/nfZ8ZhtDoP8K5-bJSKYXtsgsOyVj0llCnz2T4B2DtARfipbfQe570ycXmgwI/vprv/1/reg/0/playlist_type/DVR/initcwndbps/3773875/met/1798089453,/mh/tE/mm/44/mn/sn-nx5e6nle/ms/lva/mv/m/mvi/2/pl/40/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52338435/mt/1798088930/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgVNrniSlZvWuEcTQosEMG5BtzXBdieyOVUii4mDEXtucCIQDouHq5FDM5-vUXSkfAj9ZeTz3-CGc4HksaZR_ISauGKg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAITRNamnb-GRzJqtCmJmxD_v3ilJpS-mlpBe9XEfbIltAiB3rjdsmqbKyBFN_vsfO8fTtxuKjkqimEnrHJOLCZs2JQ%3D%3D/playlist/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798153541/ei/5VAta_aqC_a8t7EP6p7A2A0/ip/2a09:bac1:76c0:830::4ff:56/id/l3wDTgt2dl8.1/itag/94/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D135/rqh/1/hls_chunk_host/rr4---sn-ii.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCjdw1vl0m79DR2H4Mw167QJu2BrSuXE4-41o4cHv1vniQUYOtXnHk3lmAgwZfgaAba7VDuB40lL/spc/nfZ8ZlpjkD6xqs8IdIuZWSRdNgWTPngaVxZLIqRmoBeo2_sqW9Mn2BuWweBL/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2423750/met/1798131941,/mh/tE/mm/44/mn/sn-ii/ms/lva/mv/m/mvi/4/pl/52/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798131436/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAMuWL_yQHCxXsl4vS52DUo3t4QTC40YWjvxOjYLA180SAiA1nssDQ6cTdAitoX0m4PGKefpedDBPdOxpfZUZU353YQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAJz9HQ-t5is8KCUKP8XRFNP6f54AaRG0bB4T0XzI8VB6AiEAwKaFy-RONZgJmOirRo81fjdGMYy62X9FB-a3adBNKAk%3D/playlist/index.m3u8
 
 
 # Summary: 1/1 streams active
@@ -13,4 +13,4 @@ https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798111052/ei/
 # Categories: General:1
 # Countries: UK:1
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
-# Updated: 2026-12-24 05:17:33 UTC
+# Updated: 2026-12-24 17:05:41 UTC
