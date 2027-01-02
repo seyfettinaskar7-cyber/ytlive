@@ -1,11 +1,11 @@
 #EXTM3U
 #EXT-X-VERSION:3
-# Generated: 2027-01-01 21:37:37 UTC
+# Generated: 2027-01-02 05:16:04 UTC
 # Total channels: 1
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
 
 #EXTINF:-1 tvg-id="UCHPDorZxpe9c6WDnXKHCjYA" tvg-logo="logos/UCHPDorZxpe9c6WDnXKHCjYA.jpg" tvg-name="Ankara Büyükşehir Belediyesi" group-title="General",Ankara Büyükşehir Belediyesi [HLS Variant]
-https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798861056/ei/oBw4a6GONKeQsfIP3Zz6yA8/ip/2a09%3Abac5%3A6217%3A3050%3A%3A4d0%3A42/id/l3wDTgt2dl8.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/30/manifest_duration/30/maudio/1/bui/AZIlyCj1tsPpwwx-6ah9c8sHFo6OLHtsfGxR4vgX60C4PG80xnPp6-FFNW4aqN3u_0OnfDedBo0Rrgzn/spc/nfZ8ZmST7J551C7Ra1KqRZRoYRXeutdUFCK_bq5xvETvmclFCTpc19M4JecH/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/ncsapi/1/keepalive/yes/fexp/51565116%2C52227522%2C52338434/dover/11/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRQIgBvM8H9diuHmKfulauE3STWg_TQFqnUxPxn2DhbabieYCIQCkQNFzneygjDFatuzD5b9hoKhWLw3zIjUqcc1373fcAA%3D%3D/file/index.m3u8
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798888564/ei/FIg4a4uOFdXlir4Pr8yawQU/ip/2a09%3Abac5%3A7490%3A2d2%3A%3A48%3A100/id/l3wDTgt2dl8.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/30/manifest_duration/30/maudio/1/bui/AZIlyCg2BrW9MfCJ3cWJ1eoNT7KSLc3Q_ddHBcooaPRgdo83kzXBmnL9LN20dUwEPEpbpSOkYnswF4UM/spc/nfZ8ZhHFDj-stX0ZCdGO4ITrlZYhF-jnrocK06yjNqgXNDacdYPOV-ODgV9r/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/ncsapi/1/keepalive/yes/fexp/51565116%2C52227521/dover/11/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRAIgTZ6xzLJ2JJTEzISR8rRv6p7tKGhWbIPy-r4eaadwrVUCIFXfqC9hPyuC5k4BxdkdSx0HV4fpYAzZpbZeANe3BUsS/file/index.m3u8
 
 
 # Summary: 1/1 streams active
@@ -13,4 +13,4 @@ https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798861056/ei/o
 # Categories: General:1
 # Countries: UK:1
 # Individual channels: https://uticap.github.io/Youtube-to-M3u8/channels/
-# Updated: 2027-01-01 21:37:37 UTC
+# Updated: 2027-01-02 05:16:04 UTC
